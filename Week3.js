@@ -25,3 +25,4 @@ let result = processArray(nums, function(x) {
 
 console.log(result)
 
+//tver ot torn hz b
